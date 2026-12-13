@@ -4,6 +4,11 @@ Code for paper: Pelican-Sim 2.0
 
 ## News
 
+- **2026-12-13** — 🏆 Among 79 models on [TriWorldBench](https://www.triworldbench.com/#leaderboard), **Pelican-Sim 2.0** ranks **#1** in both<br>
+  **Tri-View Consistency (87.68)** and **Task Alignment (87.65)**.
+
+  <img src="assets/triworldbench_tri_view_consistency.png" width="49%" alt="TriWorldBench top five for Tri-View Consistency. Pelican-Sim 2.0 ranks first with 87.68."> <img src="assets/triworldbench_task_alignment.png" width="49%" alt="TriWorldBench top five for Task Alignment. Pelican-Sim 2.0 ranks first with 87.65.">
+
 - **2026-12-10** — 🏆 [Pelican-Sim 1.0](https://github.com/Open-X-Humanoid/Pelican-Sim1.0) ranks **#1** on the [RoboQuiz T2 (Physical Foresight) leaderboard](https://roboquiz.github.io/?track=T2),
   averaging **59.2** across six capabilities. Its end-effector (EE) error of **8.2 mm** is the lowest on the track,
   **39% lower** than runner-up LingBot-VA’s 13.5 mm.
