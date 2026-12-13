@@ -4,7 +4,7 @@ Code for paper: Pelican-Sim 2.0
 
 ## News
 
-- **2026-12-13** — 🏆 [Pelican-Sim 1.0](https://github.com/Open-X-Humanoid/Pelican-Sim1.0) ranks **#1** on the [RoboQuiz T2 (Physical Foresight) leaderboard](https://roboquiz.github.io/?track=T2),
+- **2026-12-10** — 🏆 [Pelican-Sim 1.0](https://github.com/Open-X-Humanoid/Pelican-Sim1.0) ranks **#1** on the [RoboQuiz T2 (Physical Foresight) leaderboard](https://roboquiz.github.io/?track=T2),
   averaging **59.2** across six capabilities. Its end-effector (EE) error of **8.2 mm** is the lowest on the track,
   **39% lower** than runner-up LingBot-VA’s 13.5 mm.
 
