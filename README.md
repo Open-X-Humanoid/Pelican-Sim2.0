@@ -4,6 +4,23 @@ Code for paper: Pelican-Sim 2.0
 
 ## News
 
+- **2026-12-13** — 🏆 **Pelican-Sim 2.0** ranks **#1** in both **T2** and **T3** on [WorldSimProbe](https://evophys.com/WorldSimProbe/#results)’s **RoboTwin** leaderboards.
+
+  <table>
+    <tr>
+      <th width="50%">T2 · Control Coverage</th>
+      <th width="50%">T3 · Source-Behavior Preservation</th>
+    </tr>
+    <tr>
+      <td align="center"><strong>79.3 RMFA</strong> · 14.8 points ahead of Delta</td>
+      <td align="center"><strong>76.7 RMFA</strong> · 2.6 points ahead of Delta</td>
+    </tr>
+    <tr>
+      <td><img src="assets/worldsimprobe_t2_robotwin.png" alt="WorldSimProbe T2 on RoboTwin. Pelican-Sim 2.0 ranks first with 79.3 RMFA, followed by Delta with 64.5."></td>
+      <td><img src="assets/worldsimprobe_t3_robotwin.png" alt="WorldSimProbe T3 on RoboTwin. Pelican-Sim 2.0 ranks first with 76.7 RMFA, followed by Delta with 74.1."></td>
+    </tr>
+  </table>
+
 - **2026-12-13** — 🏆 Among 79 models on [TriWorldBench](https://www.triworldbench.com/#leaderboard), **Pelican-Sim 2.0** ranks **#1** in both<br>
   **Tri-View Consistency (87.68)** and **Task Alignment (87.65)**.
 
