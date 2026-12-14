@@ -4,6 +4,25 @@ Code for paper: Pelican-Sim 2.0
 
 ## News
 
+- **2026-12-14** — 🏆 **Pelican-Sim 2.0** ranks **#1** on all three [WorldOracle](https://worldoracle-benchmark.github.io/leaderboard.html) tracks for **AgiBot G2**.
+  It earned the highest **single-view score** among **12 certified models** on each track.
+
+  | Track | Pelican-Sim 2.0 | GE-Sim 2.0 (2nd) | Lead |
+  | :--- | ---: | ---: | ---: |
+  | [WorldOracle-Core](https://worldoracle-benchmark.github.io/leaderboard.html#leaderboard) | **78.73** | 73.20 | **+5.53** |
+  | [WorldOracle-Policy](https://worldoracle-benchmark.github.io/leaderboard.html#policy-track) | **73.14** | 62.61 | **+10.53** |
+  | [WorldOracle-Long](https://worldoracle-benchmark.github.io/leaderboard.html#long-horizon) | **69.74** | 62.57 | **+7.17** |
+
+  <details>
+    <summary>View all three WorldOracle leaderboards with the Certified filter selected</summary>
+    <p><strong>WorldOracle-Core · Short-horizon prediction</strong></p>
+    <img src="assets/worldoracle_core_agibot_g2.png" width="100%" alt="WorldOracle-Core on AgiBot G2, sorted by single-view score. Pelican-Sim 2.0 leads with 78.73.">
+    <p><strong>WorldOracle-Policy · Policy rollouts</strong></p>
+    <img src="assets/worldoracle_policy_agibot_g2.png" width="100%" alt="WorldOracle-Policy on AgiBot G2, sorted by single-view score. Pelican-Sim 2.0 leads with 73.14.">
+    <p><strong>WorldOracle-Long · Complete episodes</strong></p>
+    <img src="assets/worldoracle_long_agibot_g2.png" width="100%" alt="WorldOracle-Long on AgiBot G2, sorted by single-view score. Pelican-Sim 2.0 leads with 69.74.">
+  </details>
+
 - **2026-12-13** — 🏆 **Pelican-Sim 2.0** ranks **#1** in both **T2** and **T3** on [WorldSimProbe](https://evophys.com/WorldSimProbe/#results)’s **RoboTwin** leaderboards.
 
   <table>
