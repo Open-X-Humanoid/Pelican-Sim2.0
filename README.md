@@ -19,21 +19,21 @@ Code for paper: Pelican-Sim 2.0
     <tr>
       <td rowspan="3"><a href="https://worldoracle-benchmark.github.io/leaderboard.html"><strong>WorldOracle</strong></a><br>AgiBot G2 · SV</td>
       <td>Core</td>
-      <td align="center"><strong>🥇 1 / 12</strong></td>
+      <td align="center"><strong>🥇&nbsp;1/12</strong></td>
       <td align="right"><strong>78.73</strong></td>
       <td align="right">GE-Sim 2.0 · 73.20</td>
       <td align="right">+5.53</td>
     </tr>
     <tr>
       <td>Policy</td>
-      <td align="center"><strong>🥇 1 / 12</strong></td>
+      <td align="center"><strong>🥇&nbsp;1/12</strong></td>
       <td align="right"><strong>73.14</strong></td>
       <td align="right">GE-Sim 2.0 · 62.61</td>
       <td align="right">+10.53</td>
     </tr>
     <tr>
       <td>Long</td>
-      <td align="center"><strong>🥇 1 / 12</strong></td>
+      <td align="center"><strong>🥇&nbsp;1/12</strong></td>
       <td align="right"><strong>69.74</strong></td>
       <td align="right">GE-Sim 2.0 · 62.57</td>
       <td align="right">+7.17</td>
@@ -41,14 +41,14 @@ Code for paper: Pelican-Sim 2.0
     <tr>
       <td rowspan="2"><a href="https://evophys.com/WorldSimProbe/#results"><strong>WorldSimProbe</strong></a><br>RoboTwin · RMFA</td>
       <td>T2 · Control Coverage</td>
-      <td align="center"><strong>🥇 1 / 10</strong></td>
+      <td align="center"><strong>🥇&nbsp;1/10</strong></td>
       <td align="right"><strong>79.3</strong></td>
       <td align="right">Delta · 64.5</td>
       <td align="right">+14.8</td>
     </tr>
     <tr>
-      <td>T3 · Source-Behavior Preservation</td>
-      <td align="center"><strong>🥇 1 / 10</strong></td>
+      <td>T3 · Source Behavior</td>
+      <td align="center"><strong>🥇&nbsp;1/10</strong></td>
       <td align="right"><strong>76.7</strong></td>
       <td align="right">Delta · 74.1</td>
       <td align="right">+2.6</td>
@@ -56,14 +56,14 @@ Code for paper: Pelican-Sim 2.0
     <tr>
       <td rowspan="2"><a href="https://www.triworldbench.com/#leaderboard"><strong>TriWorldBench</strong></a><br>Category scores</td>
       <td>Tri-View Consistency</td>
-      <td align="center"><strong>🥇 1 / 79</strong></td>
+      <td align="center"><strong>🥇&nbsp;1/79</strong></td>
       <td align="right"><strong>87.68</strong></td>
       <td align="right">BWM-Pro · 85.73</td>
       <td align="right">+1.95</td>
     </tr>
     <tr>
       <td>Task Alignment</td>
-      <td align="center"><strong>🥇 1 / 79</strong></td>
+      <td align="center"><strong>🥇&nbsp;1/79</strong></td>
       <td align="right"><strong>87.65</strong></td>
       <td align="right">BWM-Pro · 87.48</td>
       <td align="right">+0.17</td>
