@@ -2,7 +2,7 @@
 
 Code for paper: Pelican-Sim 2.0
 
-## 🏆 Pelican-Sim 2.0 ranks #1 on 7 leaderboards
+## 🏆 Pelican-Sim 2.0 ranks #1 on 9 leaderboards
 
 <table>
   <thead>
@@ -17,7 +17,7 @@ Code for paper: Pelican-Sim 2.0
   </thead>
   <tbody>
     <tr>
-      <td rowspan="3"><a href="https://worldoracle-benchmark.github.io/leaderboard.html"><strong>WorldOracle</strong></a><br>AgiBot G2 · SV</td>
+      <td rowspan="3"><a href="https://worldoracle-benchmark.github.io/leaderboard.html"><strong>WorldOracle</strong></a><br><strong>AgiBot G2</strong> · SV</td>
       <td>Core</td>
       <td align="center"><strong>🥇&nbsp;1/12</strong></td>
       <td align="right"><strong>78.73</strong></td>
@@ -37,6 +37,21 @@ Code for paper: Pelican-Sim 2.0
       <td align="right"><strong>69.74</strong></td>
       <td align="right">GE-Sim 2.0 · 62.57</td>
       <td align="right">+7.17</td>
+    </tr>
+    <tr>
+      <td rowspan="2"><a href="https://worldoracle-benchmark.github.io/leaderboard.html"><strong>WorldOracle</strong></a><br><strong>YAM</strong> · SV</td>
+      <td>Core</td>
+      <td align="center"><strong>🥇&nbsp;1/12</strong></td>
+      <td align="right"><strong>78.45</strong></td>
+      <td align="right">HWM-AC · 69.21</td>
+      <td align="right">+9.24</td>
+    </tr>
+    <tr>
+      <td>Long</td>
+      <td align="center"><strong>🥇&nbsp;1/12</strong></td>
+      <td align="right"><strong>63.74</strong></td>
+      <td align="right">BWM · 54.73</td>
+      <td align="right">+9.01</td>
     </tr>
     <tr>
       <td rowspan="2"><a href="https://evophys.com/WorldSimProbe/#results"><strong>WorldSimProbe</strong></a><br>RoboTwin · RMFA</td>
@@ -75,23 +90,32 @@ Code for paper: Pelican-Sim 2.0
 
 ## News
 
-- **2026-12-14** — 🏆 **Pelican-Sim 2.0** ranks **#1** on all three [WorldOracle](https://worldoracle-benchmark.github.io/leaderboard.html) tracks for **AgiBot G2**.
-  It earned the highest **single-view score** among **12 certified models** on each track.
+- **2026-12-14** — 🏆 **Pelican-Sim 2.0** ranks **#1** on all five [WorldOracle](https://worldoracle-benchmark.github.io/leaderboard.html) leaderboards for **AgiBot G2** and **YAM**.
+  It earned the highest **single-view score** among 12 certified models in each evaluation.
 
-  | Track | Pelican-Sim 2.0 | GE-Sim 2.0 (2nd) | Lead |
+  | Platform | [Core](https://worldoracle-benchmark.github.io/leaderboard.html#leaderboard) | [Policy](https://worldoracle-benchmark.github.io/leaderboard.html#policy-track) | [Long](https://worldoracle-benchmark.github.io/leaderboard.html#long-horizon) |
   | :--- | ---: | ---: | ---: |
-  | [WorldOracle-Core](https://worldoracle-benchmark.github.io/leaderboard.html#leaderboard) | **78.73** | 73.20 | **+5.53** |
-  | [WorldOracle-Policy](https://worldoracle-benchmark.github.io/leaderboard.html#policy-track) | **73.14** | 62.61 | **+10.53** |
-  | [WorldOracle-Long](https://worldoracle-benchmark.github.io/leaderboard.html#long-horizon) | **69.74** | 62.57 | **+7.17** |
+  | **AgiBot G2** | **78.73** | **73.14** | **69.74** |
+  | **YAM** | **78.45** | — | **63.74** |
+
+  WorldOracle evaluates policy rollouts on AgiBot G2 only.
 
   <details>
-    <summary>View all three WorldOracle leaderboards with the Certified filter selected</summary>
+    <summary><strong>AgiBot G2</strong> · Certified leaderboards for Core, Policy and Long</summary>
     <p><strong>WorldOracle-Core · Short-horizon prediction</strong></p>
     <img src="assets/worldoracle_core_agibot_g2.png" width="100%" alt="WorldOracle-Core on AgiBot G2, sorted by single-view score. Pelican-Sim 2.0 leads with 78.73.">
     <p><strong>WorldOracle-Policy · Policy rollouts</strong></p>
     <img src="assets/worldoracle_policy_agibot_g2.png" width="100%" alt="WorldOracle-Policy on AgiBot G2, sorted by single-view score. Pelican-Sim 2.0 leads with 73.14.">
     <p><strong>WorldOracle-Long · Complete episodes</strong></p>
     <img src="assets/worldoracle_long_agibot_g2.png" width="100%" alt="WorldOracle-Long on AgiBot G2, sorted by single-view score. Pelican-Sim 2.0 leads with 69.74.">
+  </details>
+
+  <details>
+    <summary><strong>YAM</strong> · Certified leaderboards for Core and Long</summary>
+    <p><strong>WorldOracle-Core · Short-horizon prediction</strong></p>
+    <img src="assets/worldoracle_core_yam.png" width="100%" alt="WorldOracle-Core on YAM. Pelican-Sim 2.0 ranks first with a single-view score of 78.45, ahead of HWM-AC at 69.21.">
+    <p><strong>WorldOracle-Long · Complete episodes</strong></p>
+    <img src="assets/worldoracle_long_yam.png" width="100%" alt="WorldOracle-Long on YAM. Pelican-Sim 2.0 ranks first with a single-view score of 63.74, ahead of BWM at 54.73.">
   </details>
 
 - **2026-12-13** — 🏆 **Pelican-Sim 2.0** ranks **#1** in both **T2** and **T3** on [WorldSimProbe](https://evophys.com/WorldSimProbe/#results)’s **RoboTwin** leaderboards.
