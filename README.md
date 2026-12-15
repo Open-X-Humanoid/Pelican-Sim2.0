@@ -100,20 +100,24 @@ Code for paper: Pelican-Sim 2.0
 
   WorldOracle evaluates policy rollouts on AgiBot G2 only.
 
+  **AgiBot G2 · WorldOracle-Core**
+
+  <img src="assets/worldoracle_core_agibot_g2.png" width="100%" alt="WorldOracle-Core on AgiBot G2, sorted by single-view score. Pelican-Sim 2.0 leads with 78.73.">
+
   <details>
-    <summary><strong>AgiBot G2</strong> · Certified leaderboards for Core, Policy and Long</summary>
-    <p><strong>WorldOracle-Core · Short-horizon prediction</strong></p>
-    <img src="assets/worldoracle_core_agibot_g2.png" width="100%" alt="WorldOracle-Core on AgiBot G2, sorted by single-view score. Pelican-Sim 2.0 leads with 78.73.">
+    <summary>View AgiBot G2 leaderboards for Policy and Long</summary>
     <p><strong>WorldOracle-Policy · Policy rollouts</strong></p>
     <img src="assets/worldoracle_policy_agibot_g2.png" width="100%" alt="WorldOracle-Policy on AgiBot G2, sorted by single-view score. Pelican-Sim 2.0 leads with 73.14.">
     <p><strong>WorldOracle-Long · Complete episodes</strong></p>
     <img src="assets/worldoracle_long_agibot_g2.png" width="100%" alt="WorldOracle-Long on AgiBot G2, sorted by single-view score. Pelican-Sim 2.0 leads with 69.74.">
   </details>
 
+  **YAM · WorldOracle-Core**
+
+  <img src="assets/worldoracle_core_yam.png" width="100%" alt="WorldOracle-Core on YAM. Pelican-Sim 2.0 ranks first with a single-view score of 78.45, ahead of HWM-AC at 69.21.">
+
   <details>
-    <summary><strong>YAM</strong> · Certified leaderboards for Core and Long</summary>
-    <p><strong>WorldOracle-Core · Short-horizon prediction</strong></p>
-    <img src="assets/worldoracle_core_yam.png" width="100%" alt="WorldOracle-Core on YAM. Pelican-Sim 2.0 ranks first with a single-view score of 78.45, ahead of HWM-AC at 69.21.">
+    <summary>View the YAM leaderboard for Long</summary>
     <p><strong>WorldOracle-Long · Complete episodes</strong></p>
     <img src="assets/worldoracle_long_yam.png" width="100%" alt="WorldOracle-Long on YAM. Pelican-Sim 2.0 ranks first with a single-view score of 63.74, ahead of BWM at 54.73.">
   </details>
